@@ -1,0 +1,26 @@
+# AI agent / editor config
+CLAUDE.md
+.agenteam/
+.codex/
+.hotl/
+hotl-workflow-*.md
+
+# Documentation (generated/internal)
+docs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Environment
+.env
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data artifacts
+data/

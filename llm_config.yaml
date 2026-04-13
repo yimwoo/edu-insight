@@ -1,0 +1,21 @@
+# LLM provider configuration for EduInsight
+# litellm model format: provider/model-name
+# Examples:
+#   openai/gpt-4o-mini          (needs OPENAI_API_KEY)
+#   anthropic/claude-sonnet-4-20250514  (needs ANTHROPIC_API_KEY)
+#   ollama/qwen2.5              (needs local Ollama running)
+#   deepseek/deepseek-chat      (needs DEEPSEEK_API_KEY)
+#
+# For custom OpenAI-compatible endpoints, set OPENAI_API_BASE in .env
+
+# Default model used for extraction and generation
+default_model: openai/gpt-5.4
+
+# Override per task (optional, falls back to default_model)
+models:
+  extraction: null
+  generation: null
+
+# Common parameters
+temperature: 0.3
+max_tokens: 4096
